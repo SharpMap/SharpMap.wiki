@@ -6,7 +6,7 @@
 ![Choose Items...](resources/ci.png)
 4. Browse to SharpMap.UI.dll and add that one (its located in the solution-file directory under packages/SharpMap.UI)
 5. Click OK. You should now see the sharpmap controls in the general category   
-![smtut-controls.PNG](resources/smtut-controls.PNG)
+![smtut-controls.png](resources/smtut-controls.png)
 6. Drag the MapBox control into your form and you should now have a Map on your form
 7. Select the control and in the properties dialog. Change the BackgroundColor to White   
 ![frm.png](resources/frm.png)
