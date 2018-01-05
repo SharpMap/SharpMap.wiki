@@ -13,7 +13,7 @@ The examples uses Visual Studio. I you use any other development environment you
 You can download [this zipfile](https://www.codeplex.com/Download?ProjectName=SharpMap&DownloadId=418023) to get the testdata used in this tutorial.
 
 ### Tutorials
-1. [Creating a Form with a MapControl]
+1. [[Creating a Form with a MapControl]]
 2. [Adding a layer to the Map]
 3. [Styling the layer with UniqueValueRenderer]
 4. [Adding a WMS-layer to the map]
