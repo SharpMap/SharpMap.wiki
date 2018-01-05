@@ -1,3 +1,5 @@
+[[Adding a WMS-layer to the map]]
+
 ## Adding a Tiled layer as Background
 In this step you will see how you can combine online tile-server data together with local data from shapefiles
 1. Add references to BruTile.dll and ProjNet.dll
@@ -32,7 +34,7 @@ public Form1()
             ProjNet.CoordinateSystems.Transformations.CoordinateTransformationFactory ctFact = new ProjNet.CoordinateSystems.Transformations.CoordinateTransformationFactory();
             vlay.CoordinateTransformation = ctFact.CreateFromCoordinateSystems(ProjNet.CoordinateSystems.GeographicCoordinateSystem.WGS84, ProjNet.CoordinateSystems.ProjectedCoordinateSystem.WebMercator);
             vlay.ReverseCoordinateTransformation = ctFact.CreateFromCoordinateSystems(ProjNet.CoordinateSystems.ProjectedCoordinateSystem.WebMercator, ProjNet.CoordinateSystems.GeographicCoordinateSystem.WGS84);
-     
+
     mapBox1.Map.BackgroundLayer.Add(new SharpMap.Layers.TileAsyncLayer(
                 new BruTile.Web.OsmTileSource(), "OSM"));
 
@@ -43,3 +45,5 @@ public Form1()
 ```
 3. Zoom in to nothern US and se how your ShapeFile data lines up with OpenStreetMap   
 [[resources/osm.png]]
+
+[[Create a custom tool for the MapBox control]]

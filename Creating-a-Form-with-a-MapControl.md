@@ -10,3 +10,5 @@
 6. Drag the MapBox control into your form and you should now have a Map on your form
 7. Select the control and in the properties dialog. Change the BackgroundColor to White   
 ![frm.png](resources/frm.png)
+
+[[Adding a layer to the Map]]

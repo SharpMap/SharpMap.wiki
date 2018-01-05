@@ -1,3 +1,5 @@
+[[Adding a Tiled layer as Background]]
+
 ## Events provided by MapBox
 The MapBox control supplies a set of custom events in additon to those it derives because of inheritance from `System.Windows.Forms.Control`.
 
@@ -50,7 +52,7 @@ public abstract class CustomMapTool
     public event EventHandler MapControlChanged;
 
     /// <summary>
-    /// The event invoker 
+    /// The event invoker
     /// </summary>
     /// <remarks>Override this method to wire to <see cref="MapBox"/>s events. Don't forget to call <c>base.OnMapControlChanged(e);</c> to invoke the event.</remarks>
     /// <param name="e">The event arguments</param>

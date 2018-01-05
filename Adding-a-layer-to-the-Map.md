@@ -1,3 +1,5 @@
+[[Creating a Form with a MapControl]]
+
 ## Adding a layer to the Map
 In the step you will add a layer to the mapcontrol created in the first step of the tutorial.
 
@@ -27,3 +29,5 @@ mapBox1.ActiveTool = SharpMap.Forms.MapBox.Tools.Pan;
 ```
 6. Run the application again and you should now be able to pan and zoom (by scrolling the mouse-wheel) in the map    
 ![[resources/states.png]]
+
+[[Styling the layer with UniqueValueRenderer]]

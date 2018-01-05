@@ -1,3 +1,5 @@
+[[Adding a layer to the Map]]
+
 ## Styling the layer with UniqueValueRenderer
 
 In this step we will style the map with different color dependent on attribute value
@@ -33,3 +35,5 @@ mapBox1.ActiveTool = SharpMap.Forms.MapBox.Tools.Pan;
 ```
 2. You should now have a map that looks something like this    
 [[resources/colorstates.png]]
+
+[[Adding a WMS-layer to the map]]
