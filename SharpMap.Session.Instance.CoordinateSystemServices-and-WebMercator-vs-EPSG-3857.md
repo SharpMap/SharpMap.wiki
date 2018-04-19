@@ -5,27 +5,36 @@
 This is also an issue if you are dynamically transforming layers to or from 3857 by setting `Layer.TargetSRID` to define the transformation.
 
 A session-based solution is to replace the 3857 definition at startup: 
-```
-Using SharpMap.CoordinateSystems;
-Using ProjNet.CoordinateSystems.Transformations;
-Using SharpMap.Converters.WellKnownText;
+```C#
+using SharpMap.CoordinateSystems;
+using ProjNet.CoordinateSystems.Transformations;
+using SharpMap.Converters.WellKnownText;
 
-CoordinateSystemServices css = new CoordinateSystemServices(
-     new CoordinateSystemFactory(Text.Encoding.UTF8), 
-     new CoordinateTransformationFactory(),
-     SpatialReference.GetAllReferenceSystems());
-```
-Now replace the EPSG definition with the WebMercator definition:
-```
-  ProjectedCoordinateSystem pcs = ProjectedCoordinateSystem.WebMercator;
-  css.AddCoordinateSystem(pcs.AuthorityCode, pcs);
-```
-And complete initializing the SharpMap Session Instance:
-```
-var gss = new NetTopologySuite.NtsGeometryServices();
-SharpMap.Session.Instance.SetGeometryServices(gss);
-SharpMap.Session.Instance.SetCoordinateSystemServices(css);
-SharpMap.Session.Instance.SetCoordinateSystemRepository(css);
+public static class SharpMapUtility 
+{
+    /// <summary>
+    /// Method to configure the SharpMap session.
+    /// </summary>
+    public static void Configure () 
+    {
+
+        // Create and populate coordinate system services object
+        CoordinateSystemServices css = new CoordinateSystemServices(
+           new CoordinateSystemFactory(Text.Encoding.UTF8), 
+           new CoordinateTransformationFactory(),
+           SpatialReference.GetAllReferenceSystems());
+
+        // Now replace the EPSG definition with the WebMercator definition:
+        ProjectedCoordinateSystem pcs = ProjectedCoordinateSystem.WebMercator;
+        css.AddCoordinateSystem(pcs.AuthorityCode, pcs);
+
+        // And complete initializing the SharpMap Session Instance:
+        var gss = new NetTopologySuite.NtsGeometryServices();
+        SharpMap.Session.Instance.SetGeometryServices(gss)
+            .SetCoordinateSystemServices(css);
+            .SetCoordinateSystemRepository(css);
+    }
+}
 ```
 Now, data will be correctly transformed whenever using 3857 in `css.CreateTransformation(int sourceSrid, int targetSrid)` or `Layer.TargetSRID`.
 
