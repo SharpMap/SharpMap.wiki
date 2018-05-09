@@ -7,7 +7,7 @@
 ## Usage
 A tutorial has been designed to give new users a quick (relatively speaking) introduction to the concepts behind SharpMap. It is arranged in examples with increasing complexity. Users can jump to any section at any time although it is recommended that absolute beginners work on sections sequentially.
 
-The examples uses Visual Studio. I you use any other development environment you can probably do similar tasks.
+The examples uses Visual Studio. If you use any other development environment you can probably do similar tasks.
 
 #### TestData
 You can download this [zip file](../resources/states_ugl.zip) to get the shapefile data used in this tutorial.
