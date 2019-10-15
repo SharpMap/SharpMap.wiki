@@ -10,7 +10,7 @@ A tutorial has been designed to give new users a quick (relatively speaking) int
 The examples uses Visual Studio. If you use any other development environment you can probably do similar tasks.
 
 #### TestData
-You can download this [zip file](../resources/states_ugl.zip) to get the shapefile data used in this tutorial.
+You can download this [zip file](https://github.com/SharpMap/SharpMap/wiki/resources/states_ugl.zip) to get the shapefile data used in this tutorial.
 
 #### Tutorials
 1. [[Creating a Form with a MapControl]]
