@@ -2,7 +2,7 @@
 1. Start Visual Studio and create a new Windows Application
 2. Add references to SharpMap and SharpMap.UI via NuGet Package Manager
 3. Open the designer for Form1
-4. In the toolbox, find the General category at the bottom and right click ans choose "Choose Items"   
+4. In the toolbox, find the General category at the bottom and right click and choose "Choose Items"   
 ![Choose Items...](resources/ci.png)
 4. Browse to SharpMap.UI.dll and add that one (its located in the solution-file directory under packages/SharpMap.UI)
 5. Click OK. You should now see the sharpmap controls in the general category   
