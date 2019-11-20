@@ -31,7 +31,7 @@ public static class SharpMapUtility
         // And complete initializing the SharpMap Session Instance:
         var gss = new NetTopologySuite.NtsGeometryServices();
         SharpMap.Session.Instance.SetGeometryServices(gss)
-            .SetCoordinateSystemServices(css);
+            .SetCoordinateSystemServices(css)
             .SetCoordinateSystemRepository(css);
     }
 }
